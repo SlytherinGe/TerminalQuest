@@ -1,0 +1,11 @@
+# Memory Maze - Roguelike Game
+#
+# This game uses only Python standard library.
+# No dependencies required!
+#
+# On Windows, if you get an error about 'curses',
+# install the compatibility package:
+#   pip install windows-curses
+#
+# On Linux/macOS, just run directly:
+#   python3 game.py
